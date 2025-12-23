@@ -4,7 +4,6 @@ const blockedSites = [
   "facebook.com",
   "tiktok.com"
 ];
-//wresdgfnvbsdzxvc cxzv 
 
 
 chrome.storage.sync.get(["enabled"], (data) => {
